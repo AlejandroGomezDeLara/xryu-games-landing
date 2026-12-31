@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://xryugames.pages.dev/sitemap.xml
