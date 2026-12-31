@@ -20,7 +20,6 @@ const rueda = () => {
   clearTimeout(guardia); guardia = setTimeout(planB, 5500); peli.play().catch(planB);
 };
 if (!quieto && scrollY < 200 && !document.hidden) rueda();
-$('#sonido').onclick = () => { peli.muted = false; peli.currentTime = 0; scrollTo({ top: 0 }); rueda(); };
 
 /* Vídeos de los juegos: solo se descargan y se mueven mientras se ven. */
 const ojo = new IntersectionObserver(l => { for (const { target: v, isIntersecting: si } of l) {

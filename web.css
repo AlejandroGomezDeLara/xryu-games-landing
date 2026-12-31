@@ -46,11 +46,12 @@ svg{width:1.25em;height:1.25em;flex:none}
 
 /* Portada: la película llena la pantalla y el texto se pone a los lados del logo */
 .portada{position:relative;display:grid;gap:22px;padding-bottom:clamp(110px,15vw,180px)}
-.pelicula{width:100%;aspect-ratio:1;object-fit:cover;-webkit-mask:linear-gradient(#000 84%,#0000);mask:linear-gradient(#000 84%,#0000)}
+.pelicula{width:100%;aspect-ratio:7/8;object-fit:cover;-webkit-mask:linear-gradient(#000 84%,#0000);mask:linear-gradient(#000 84%,#0000)}
 .quien{margin-inline:max(5vw,20px)}
 .solo-lector{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
-@media(max-width:959px){.portada{padding-top:52px}}
-@media(min-width:620px){.pelicula{aspect-ratio:16/9}}
+/* En móvil y tableta la película sube hasta arriba, por debajo de la cabecera; al ser algo más alta, el logo queda libre */
+@media(min-width:620px){.pelicula{aspect-ratio:3/2}}
+@media(min-width:960px){.pelicula{aspect-ratio:16/9}}
 @media(min-width:1200px) and (min-aspect-ratio:3/2){
  .portada{height:max(100svh,600px,min(56.25vw,118svh));padding:0;overflow:clip}
  .pelicula{position:absolute;inset:0;height:100%;aspect-ratio:auto;object-position:50% 100%;-webkit-mask:linear-gradient(#000 88%,#0000);mask:linear-gradient(#000 88%,#0000)}
