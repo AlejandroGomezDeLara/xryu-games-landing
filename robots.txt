@@ -1,3 +1,3 @@
 User-agent: *
 Allow: /
-Sitemap: https://alejandrogomezdelara.github.io/xryu-games-landing/sitemap.xml
+Sitemap: https://xryugames.com/sitemap.xml
